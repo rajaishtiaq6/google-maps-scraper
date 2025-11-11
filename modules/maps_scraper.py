@@ -588,6 +588,7 @@ class GoogleMapsScraper:
                             time.sleep(REQUEST_DELAY)
 
                             # Click the card with retry
+                            old_url = driver.current_url
                             for click_attempt in range(MAX_RETRIES):
                                 try:
                                     clickable = card.find_element(By.CSS_SELECTOR, 'a.hfpxzc')
@@ -599,6 +600,17 @@ class GoogleMapsScraper:
                                         time.sleep(RETRY_DELAY)
                                     else:
                                         raise
+
+                            # CRITICAL FIX: Wait for URL to change (ensures detail panel is updated)
+                            # This prevents extracting stale data from the previous business
+                            try:
+                                WebDriverWait(driver, 5).until(
+                                    lambda d: d.current_url != old_url
+                                )
+                                # Additional wait for detail panel content to fully load
+                                time.sleep(1.5)
+                            except TimeoutException:
+                                log.warning(f"URL did not change after clicking {business.name}")
 
                             # Extract detailed information (phone, website, address, etc.)
                             detailed_info = self.extract_detailed_info(driver)
