@@ -291,8 +291,8 @@ Built with these excellent open-source projects:
 
 ## 📧 Support
 
-- **Issues:** [GitHub Issues](https://github.com/yourusername/google-maps-scraper/issues)
-- **Discussions:** [GitHub Discussions](https://github.com/yourusername/google-maps-scraper/discussions)
+- **Issues:** [GitHub Issues](https://github.com/rajaishtiaq6/google-maps-scraper/issues)
+- **Discussions:** [GitHub Discussions](https://github.com/rajaishtiaq6/google-maps-scraper/discussions)
 
 ---
 

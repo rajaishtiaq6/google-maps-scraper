@@ -39,6 +39,7 @@ result.csv
 *.json
 
 # Logs
+logs/
 *.log
 
 # OS
