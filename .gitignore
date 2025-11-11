@@ -37,6 +37,7 @@ ENV/
 *.csv
 result.csv
 *.json
+*.bak
 
 # Logs
 logs/
