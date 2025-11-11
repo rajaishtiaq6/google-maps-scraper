@@ -1,0 +1,12 @@
+# Google Maps Scraper Requirements
+
+# Selenium and browser automation
+selenium>=4.15.0
+undetected-chromedriver>=3.5.4
+
+# Progress bar
+tqdm>=4.66.0
+
+# Data handling
+python-dateutil>=2.8.2
+

@@ -1,0 +1,16 @@
+# Google Maps Scraper Configuration
+
+# Default search settings
+search_query: "turkish stores in toronto Canada"
+total_results: 20
+
+# Output settings
+output_file: "result.csv"
+append_mode: false
+
+# Browser settings
+headless: true
+
+# Logging
+verbose: false
+
